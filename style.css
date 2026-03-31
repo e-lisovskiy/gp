@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    background-color: white;
+    box-shadow: 0 0 16px rgba(38, 38, 38, 0.16);
+    padding: 15px 0;
+
+}
+
+
+/* Обращаемся к колонке, в которой лежат кнопки */
+.col-xs-6.end-xs {
+    display: flex;         /* Включаем флекс */
+    justify-content: flex-end; /* Прижимаем кнопки к правому краю */
+    align-items: center;   /* Выравниваем их по центру высоты */
+    gap: 12px;             /* Добавляем расстояние между кнопками */
+}
+
+/* header button {
+    width: 78px;
+    height: 40px;
+     Убираем лишние отступы и рамки, чтобы кнопки выглядели аккуратно
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+} */
+
+header .entrance {
+    width: 78px;
+    height: 40px;
+    background-color: white;
+    border-radius: 2px;
+    border: 2px solid #E0E0E0;
+}
+
+header .basket {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: none;
+}
+
+.search {
+    padding: 30px 0;
+}
+
+.search__input {
+    width: 100%;
+    height: 48px;
+
+    border: none;
+    border-bottom: 1px solid #97979770;
+    
+    font-size: 16px;
+    outline: none;
+}
+
+.search__input::placeholder {
+    color: #62626250;
+}
+
+main h1 {
+    font-weight: 400;
+    font-size: 22px;
+    color: #1D1D1D;
+    padding: 0 0 16px;
+}
+
+.restaurant-card__img {
+    width: 100%;
+    height: 256px;
+    object-fit: cover;
+    padding: 0 0 16px;
+}
+
+main h3 {
+    font-weight: 400;
+    font-size: 16px;
+    color: #1D1D1D;
+}
+
+main .restaurant_card__info {
+    font-weight: 400;
+    font-size: 14px;
+    color: #626262;
+    line-height: 2;
+}
+
+main .restaurant_card__time {
+    color: #1D1D1D;
+}
+
+@media (min-width: 1024px) {
+    main {
+        padding-bottom: 30px;
+    }
+}
+
+.restaurant_card {
+    display: block;
+    text-decoration: none;
+    padding: 0 0 36px;
+}
+
+footer {
+    background-color: #262626;
+    padding: 0 0 30px;
+}
+
+.footer_logo {
+    width: 190px;
+    padding: 56px 0 40px;
+}
+
+.simple-line {
+    border: none;
+    border-top: 1px solid #979797;
+    padding: 0 0 32px;
+}
+
+.simple-line-centr {
+    border: none;
+    border-top: 1px solid #979797;
+    margin: 25px 0 0 0;
+}
+
+select {
+    width: 100%;
+    height: 40px;
+}
+
+.select-wrapper {
+    padding: 0 0 33px;
+}
+
+.social_media {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 0 0 17px;
+}
+
+.social_media_tag {
+    color: #49A144;
+}
+
+.social_media_link {
+    padding: 0 0 39px;
+}
+
+.social_media_link a {
+    text-decoration: none;
+}
+
+.footer_menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 3;
+}
+
+.store {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 32px 0;
+}
+
+.footer_link a{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 3;
+}
+
+.footer_menu a:hover {
+    color: #327430;
+}
+
+select {
+    font-size: 13px;
+    font-weight: 400;
+    appearance: none;
+    background-image: url('img/world.svg'), url('img/arrow_world.svg');
+    background-repeat: no-repeat;
+    background-size: 16px;
+    background-position: 1em center, right 1em center;
+    background-color: #3B3B3B;
+    padding: 0 40px;
+    color: white;
+    border-radius: 2px;
+    border: none;
+}
+
+.btn_top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background-color: #59BD5A;
+    border-radius: 2px;
+    position: fixed;
+    bottom: 24px;
+    right: 16px;
+    z-index: 100;
+}
+
+@media (max-width: 767px) {
+    .btn_top {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.name_restaurant_content {
+    background-color: white;
+    margin: 80px 0;
+    position: relative; /* Чтобы плашка могла двигаться относительно секции */
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1)
+}
+
+.name_restaurant h1 {
+    font-size: 36px;
+    font-weight: 400;
+    color: #1D1D1D;
+    padding: 38px 0 54px 38px;
+}
+
+.name_restaurant p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #626262;
+    padding: 0 50px 0 38px;
+}
+
+.name_restaurant button {
+    width: 100px;
+    height: 32px;
+    font-size: 13px;
+    font-weight: 400;
+    background-color: #262626;
+    color: white;
+    border-radius: 16px;
+    border: none;
+}
+
+.name_restaurant_info {
+    display: inline-flex;
+    align-items: center;
+    padding-bottom: 38px;
+}
+
+.name_restaurant {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-image: url('img/background.webp')
+    
+}
+
+@media (max-width: 767px) {
+    .name_restaurant_content {
+        display: flex;
+        flex-direction: column;
+        margin: 150px 0 -40px 0;
+        padding: 20px;
+    }
+
+    .name_restaurant_content h1 {
+        font-size: 24px;
+        padding: 24px 0 40px;
+        text-align: center;
+    }
+
+    .name_restaurant_content p {
+        padding: 0 0 16px 0;
+    }
+
+    .name_restaurant_info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .name_restaurant_info {
+        padding-bottom: 24px;
+    }
+}
+
+.menu_categories {
+    display: block;
+    padding: 32px 0 32px 0;
+    width: 100%;
+
+}
+
+@media (max-width: 767px) {
+    .menu_categories {
+    padding: 72px 0 32px 0;
+    }
+}
+
+.menu_categories a {
+    color: #626262;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 0 40px 0 0;
+}
+
+.menu_categories a:hover {
+    color: #327430;
+}
+
+.menu_categories .col-xs-12 {
+    display: flex;
+    overflow-x: auto; /* Явно указываем скролл только по горизонтали */
+    overflow-y: hidden; /* Запрещаем вертикальный скролл */
+    white-space: nowrap;
+    
+    /* Эти свойства помогут, чтобы колонка не сжималась */
+    flex-wrap: nowrap;
+    width: 100%; 
+    
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+
+}
+
+.menu_categories a:last-child {
+    padding-right: 20px; 
+}
+
+
+.simple-line-categories {
+    border: none;
+    border-top: 1px solid #E3E3E3;
+}
+
+.menu_category {
+    font-size: 22px;
+    font-weight: 400;
+    padding: 56px 0 32px 0;
+    color: #1D1D1D;
+}
+
+.restaurant-item {
+    background-color: white;
+    border: 1px solid #DBDBDB;
+    border-radius: 2px;
+    margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+    .restaurant-item {
+        margin-bottom: 32px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .restaurant-item {
+        margin-bottom: 50px;
+    }
+}
+
+.food_img {
+    width: calc(100% + 3px); /* Растягиваем чуть больше ширины колонки */
+    height: calc(100% + 2px); /* Компенсируем рамку сверху и снизу */
+    margin: -1px; /* Сдвигаем картинку, чтобы она перекрыла border карточки */
+    object-fit: cover;
+    display: block;
+}
+
+.restaurant-item__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+
+.name_food {
+    font-size: 16px;
+    font-weight: 400;
+    padding: 16px 0 0 16px;
+    color: #1D1D1D;
+}
+
+.food_description {
+    font-size: 13px;
+    font-weight: 400;
+    padding: 8px 0 0 16px;
+    color: #626262;
+}
+
+.food_price {
+    align-items: flex-end;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 16px 0 16px 16px;
+    color: #1D1D1D;
+}
+
+

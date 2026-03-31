@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/flexboxgrid2@7.2.1/flexboxgrid2.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="row middle-xs between-xs">
+          <div class="col-xs-6">
+            <img src="img/logo.svg" alt="Логотип" />
+          </div>
+
+          <div class="col-xs-6 end-xs">
+            <button type="button" class="entrance" name="entrance">
+              Войти
+            </button>
+            <button type="button" class="basket" aria-label="Открыть корзину">
+              <img src="img/basket.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="search">
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12">
+            <form class="search__form">
+              <input
+                type="search"
+                class="search__input"
+                placeholder="Поиск по ресторанам и кухням"
+              />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12">
+            <h1>Рестораны в Москве</h1>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-1-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>Макдоналдс — Газетный</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽₽</span> •
+                <span class="restaurant_card__food">Бургеры</span><br />
+                <span class="restaurant_card__time">25 - 35 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-2-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>DimSum & Co — ЦДМ</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽</span> •
+                <span class="restaurant_card__food"
+                  >понская • Китайская • Азиатская</span
+                ><br />
+                <span class="restaurant_card__time">40 - 50 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-3-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>ДвижОК — Манежная</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽</span> •
+                <span class="restaurant_card__food"
+                  >Американская • Европейская</span
+                ><br />
+                <span class="restaurant_card__time">35 - 45 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-4-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>НЯ — NHA</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽₽</span> •
+                <span class="restaurant_card__food">Вьетнамская</span><br />
+                <span class="restaurant_card__time">30 - 40 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-5-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>Точка Дзы — Цветной</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽₽</span> •
+                <span class="restaurant_card__food">Вьетнамская</span><br />
+                <span class="restaurant_card__time">40 - 50 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-6-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>Cinnabon</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽</span> •
+                <span class="restaurant_card__food"
+                  >Выпечка • Десерты • Капкейки</span
+                ><br />
+                <span class="restaurant_card__time">25 - 35 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card"">
+              <img
+                src="img/p-card-7-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>PIZZELOVE</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽₽</span> •
+                <span class="restaurant_card__food">Пицца</span><br />
+                <span class="restaurant_card__time">15 - 25 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-8-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>Zю кафе — Тверская</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽₽</span> •
+                <span class="restaurant_card__food">Японская</span><br />
+                <span class="restaurant_card__time">25 - 35 мин</span>
+              </p>
+            </a>
+          </div>
+
+          <div class="col-xs-12 col-md-6 col-lg-4">
+            <a href="traktir_pushkin.html" class="restaurant_card">
+              <img
+                src="img/p-card-9-img.webp"
+                class="restaurant-card__img"
+                alt="Макдоналдс"
+              />
+              <h3>Bar BQ Cafe — Манежная</h3>
+              <p class="restaurant_card__info">
+                <span class="restaurant_card__price">₽₽₽</span> •
+                <span class="restaurant_card__food">Европейская</span><br />
+                <span class="restaurant_card__time">30 - 40 мин</span>
+              </p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12">
+            <img src="img/white-logo.svg" class="footer_logo" alt="Логотип" />
+            <hr class="simple-line" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-7 col-mg-3 col-lg-3">
+            <form>
+              <label for="language-select"></label>
+              <div class="select-wrapper">
+                <select name="language" id="language-select">
+                  <option value="russia">Русский</option>
+                  <option value="english">Английский</option>
+                </select>
+              </div>
+            </form>
+
+            <p class="social_media">
+              <span class="social_media_tag">#</span>
+              <span class="social_media_ubereats">UberEats</span>
+            </p>
+
+            <div class="social_media_link">
+              <a href="https://www.facebook.com/" target="_blank">
+                <img
+                  src="img/facebook.svg"
+                  alt="facebook"
+                  width="24px"
+                  height="24px"
+                />
+              </a>
+              <a href="https://x.com/" target="_blank">
+                <img
+                  src="img/twitter.svg"
+                  alt="twitter"
+                  width="24px"
+                  height="24px"
+                />
+              </a>
+              <a href="http://instagram.com/" target="_blank">
+                <img
+                  src="img/instagram.svg"
+                  alt="instagram"
+                  width="24px"
+                  height="24px"
+                />
+              </a>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4 col-lg-offset-1">
+            <nav class="footer_menu">
+              <a href="#">Об UberEats</a><br />
+              <a href="#">Станьте партнёром по доставке</a><br />
+              <a href="#">Станьте парнёром-рестораном</a>
+            </nav>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <nav class="footer_menu">
+              <a href="#">Все города</a><br />
+              <a href="#">Цены</a><br />
+              <a href="#">Помощь</a><br />
+              <a href="#">FAQs</a>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12">
+            <hr class="simple-line-centr" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12">
+            <div class="store">
+              <img src="img/apple.png" alt="appstore" height="40px" />
+              <img src="img/google.png" alt="googlestore" height="40px" />
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12">
+            <hr class="simple-line" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <div class="footer_link">
+              <a href="">© 2017 Uber Technologies Inc.</a>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <div class="footer_link">
+              <a href="#">Обработка персональных данных</a>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <div class="footer_link">
+              <a href="#">Пользовательское соглашение</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a class="btn_top" href="#top">
+      <img src="img/arrow.svg" alt="на верх" />
+    </a>
+  </body>
+</html>
