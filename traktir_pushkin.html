@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/flexboxgrid2@7.2.1/flexboxgrid2.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="row middle-xs between-xs">
+          <div class="col-xs-6">
+            <img src="img/logo.svg" alt="Логотип" />
+          </div>
+
+          <div class="col-xs-6 end-xs">
+            <button type="button" class="entrance" name="entrance">
+              Войти
+            </button>
+            <button type="button" class="basket" aria-label="Открыть корзину">
+              <img src="img/basket.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="name_restaurant">
+        <div class="container">
+          <div class="row">
+            <div class="col-xs-12 col-md-7 col-lg-5">
+              <div class="name_restaurant_content">
+                <h1>Трактир «Пушкин»</h1>
+                <div class="name_restaurant_info">
+                  <p>₽₽₽ • Европейская</p>
+                  <button>40 - 50 мин</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="menu_categories">
+        <div class="container">
+          <div class="row">
+            <div class="col-xs-12">
+              <a href="#">Закуски</a>
+              <a href="#">Салаты</a>
+              <a href="#">Супы</a>
+              <a href="#">Горячие блюда</a>
+              <a href="#">Гарниры</a>
+              <a href="#">Десерты</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <hr class="simple-line-categories" />
+
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12">
+            <h2 class="menu_category">Закуски</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12 col-md-12 col-lg-6">
+            <article class="restaurant-item">
+              <div class="row">
+                <div class="col-xs-8 col-md-9 col-lg-8">
+                  <div class="restaurant-item__content">
+                    <div class="restaurant-item__top">
+                      <h3 class="name_food">Сельдь на бородинском хлебе</h3>
+                      <p class="food_description">С яйцом и огурцом</p>
+                    </div>
+
+                    <p class="food_price">240 ₽</p>
+                  </div>
+                </div>
+
+                <div class="col-xs-4 col-md-3 col-lg-4">
+                  <img
+                    class="food_img"
+                    src="img/menu_1.webp"
+                    alt="Сельдь на бородинском хлебе"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-xs-12 col-md-12 col-lg-6">
+            <article class="restaurant-item">
+              <div class="row">
+                <div class="col-xs-8 col-md-9 col-lg-8">
+                  <div class="restaurant-item__content">
+                    <div class="restaurant-item__top">
+                      <h3 class="name_food">Соленья ассорти</h3>
+                      <p class="food_description"></p>
+                    </div>
+
+                    <p class="food_price">320 ₽</p>
+                  </div>
+                </div>
+
+                <div class="col-xs-4 col-md-3 col-lg-4">
+                  <img
+                    class="food_img"
+                    src="img/menu_2.webp"
+                    alt="Сельдь на бородинском хлебе"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-xs-12 col-md-12 col-lg-6">
+            <article class="restaurant-item">
+              <div class="row">
+                <div class="col-xs-8 col-md-9 col-lg-8">
+                  <div class="restaurant-item__content">
+                    <div class="restaurant-item__top">
+                      <h3 class="name_food">Грибы маринованные</h3>
+                      <p class="food_description"></p>
+                    </div>
+
+                    <p class="food_price">300 ₽</p>
+                  </div>
+                </div>
+
+                <div class="col-xs-4 col-md-3 col-lg-4">
+                  <img
+                    class="food_img"
+                    src="img/menu_3.webp"
+                    alt="Сельдь на бородинском хлебе"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-xs-12 col-md-12 col-lg-6">
+            <article class="restaurant-item">
+              <div class="row">
+                <div class="col-xs-8 col-md-9 col-lg-8">
+                  <div class="restaurant-item__content">
+                    <div class="restaurant-item__top">
+                      <h3 class="name_food">Сало домашнее с горчицей</h3>
+                      <p class="food_description"></p>
+                    </div>
+
+                    <p class="food_price">320 ₽</p>
+                  </div>
+                </div>
+
+                <div class="col-xs-4 col-md-3 col-lg-4">
+                  <img
+                    class="food_img"
+                    src="img/menu_4.webp"
+                    alt="Сельдь на бородинском хлебе"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-xs-12 col-md-12 col-lg-6">
+            <article class="restaurant-item">
+              <div class="row">
+                <div class="col-xs-8 col-md-9 col-lg-8">
+                  <div class="restaurant-item__content">
+                    <div class="restaurant-item__top">
+                      <h3 class="name_food">Малосольная семга</h3>
+                      <p class="food_description"></p>
+                    </div>
+
+                    <p class="food_price">390 ₽</p>
+                  </div>
+                </div>
+
+                <div class="col-xs-4 col-md-3 col-lg-4">
+                  <img
+                    class="food_img"
+                    src="img/menu_5.webp"
+                    alt="Сельдь на бородинском хлебе"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-xs-12 col-md-12 col-lg-6">
+            <article class="restaurant-item">
+              <div class="row">
+                <div class="col-xs-8 col-md-9 col-lg-8">
+                  <div class="restaurant-item__content">
+                    <div class="restaurant-item__top">
+                      <h3 class="name_food">Язык говяжий с хреном</h3>
+                      <p class="food_description"></p>
+                    </div>
+
+                    <p class="food_price">350 ₽</p>
+                  </div>
+                </div>
+
+                <div class="col-xs-4 col-md-3 col-lg-4">
+                  <img
+                    class="food_img"
+                    src="img/menu_6.webp"
+                    alt="Сельдь на бородинском хлебе"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12">
+            <img src="img/white-logo.svg" class="footer_logo" alt="Логотип" />
+            <hr class="simple-line" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-7 col-mg-3 col-lg-3">
+            <form>
+              <label for="language-select"></label>
+              <div class="select-wrapper">
+                <select name="language" id="language-select">
+                  <option value="russia">Русский</option>
+                  <option value="english">Английский</option>
+                </select>
+              </div>
+            </form>
+
+            <p class="social_media">
+              <span class="social_media_tag">#</span>
+              <span class="social_media_ubereats">UberEats</span>
+            </p>
+
+            <div class="social_media_link">
+              <a href="https://www.facebook.com/" target="_blank">
+                <img
+                  src="img/facebook.svg"
+                  alt="facebook"
+                  width="24px"
+                  height="24px"
+                />
+              </a>
+              <a href="https://x.com/" target="_blank">
+                <img
+                  src="img/twitter.svg"
+                  alt="twitter"
+                  width="24px"
+                  height="24px"
+                />
+              </a>
+              <a href="http://instagram.com/" target="_blank">
+                <img
+                  src="img/instagram.svg"
+                  alt="instagram"
+                  width="24px"
+                  height="24px"
+                />
+              </a>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4 col-lg-offset-1">
+            <nav class="footer_menu">
+              <a href="#">Об UberEats</a><br />
+              <a href="#">Станьте партнёром по доставке</a><br />
+              <a href="#">Станьте парнёром-рестораном</a>
+            </nav>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <nav class="footer_menu">
+              <a href="#">Все города</a><br />
+              <a href="#">Цены</a><br />
+              <a href="#">Помощь</a><br />
+              <a href="#">FAQs</a>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12">
+            <hr class="simple-line-centr" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12">
+            <div class="store">
+              <img src="img/apple.png" alt="appstore" height="40px" />
+              <img src="img/google.png" alt="googlestore" height="40px" />
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12">
+            <hr class="simple-line" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <div class="footer_link">
+              <a href="">© 2017 Uber Technologies Inc.</a>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <div class="footer_link">
+              <a href="#">Обработка персональных данных</a>
+            </div>
+          </div>
+
+          <div class="col-xs-12 col-mg-4 col-lg-4">
+            <div class="footer_link">
+              <a href="#">Пользовательское соглашение</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a class="btn_top" href="#top">
+      <img src="img/arrow.svg" alt="на верх" />
+    </a>
+  </body>
+</html>
